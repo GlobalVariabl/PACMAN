@@ -31,7 +31,17 @@ WHITE = (255, 255, 255)
 YELLOW = (255, 255, 0)
 RED = (255, 0, 0)
 TITLE_Y = 40    
-HIGHSCORES_FILE = "../Pac_man/scores.json"
+HIGHSCORES_FILE = "/Pac_man/scores.json"
 
 # score bourd
 SCORES_TEMPLATE = ASSETS / "Retro Arcade High Scores.png"
+
+# In-Game HUD
+LIVES1 = ASSETS / "Retro Arcade Game HUD Template lives1.png"
+LIVES2 = ASSETS / "Retro Arcade Game HUD Template lives2.png"
+LIVES3 = ASSETS / "Retro Arcade Game HUD Template lives3.png"
+X_BUTTON = ASSETS / "paused.png"
+
+
+RESUME_BUTTON = ASSETS / "resume_button.png"
+MENU_BUTTON = ASSETS /  "main_menu_button.png"
