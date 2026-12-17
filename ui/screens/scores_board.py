@@ -102,7 +102,6 @@ class Scores_Board(Screen):
         """Draw the background, the title, the scores and the back button."""
         super().draw(surface)
         self.scores = self.store.top()
-
         surface.blit(self.logo, self.logo_rect)
         if not self.scores:
             text = self.font.render("No scores yet", True, YELLOW)
